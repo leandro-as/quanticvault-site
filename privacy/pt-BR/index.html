@@ -1,0 +1,139 @@
+<!doctype html>
+<!--
+GERADO por scripts/privacy-gen.mjs a partir de docs/privacy/pt-BR.md — não edite à mão.
+Placeholders (nome entre chaves duplas): lista em docs/README.md. Blocos "IF flags.x" valem só com a flag
+ligada: com ela desligada, apague do comentário IF até o END (na fonte .md e rode o gerador).
+-->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quantic Vault — Política de Privacidade</title>
+<meta name="description" content="Política de privacidade do Quantic Vault: seus arquivos e seu padrão ficam criptografados no seu iPhone, e o app não coleta nenhum dado pessoal.">
+<link rel="alternate" hreflang="en-US" href="../en-US/">
+<link rel="alternate" hreflang="en-GB" href="../en-GB/">
+<link rel="alternate" hreflang="pt-BR" href="../pt-BR/">
+<link rel="alternate" hreflang="pt-PT" href="../pt-PT/">
+<link rel="alternate" hreflang="es-ES" href="../es-ES/">
+<link rel="alternate" hreflang="es-MX" href="../es-MX/">
+<link rel="alternate" hreflang="fr-FR" href="../fr-FR/">
+<link rel="alternate" hreflang="de-DE" href="../de-DE/">
+<link rel="alternate" hreflang="it" href="../it/">
+<link rel="alternate" hreflang="nl" href="../nl/">
+<link rel="alternate" hreflang="pl" href="../pl/">
+<link rel="alternate" hreflang="tr" href="../tr/">
+<link rel="alternate" hreflang="ru" href="../ru/">
+<link rel="alternate" hreflang="uk" href="../uk/">
+<link rel="alternate" hreflang="ja" href="../ja/">
+<link rel="alternate" hreflang="ko" href="../ko/">
+<link rel="alternate" hreflang="zh-Hans" href="../zh-Hans/">
+<link rel="alternate" hreflang="zh-Hant" href="../zh-Hant/">
+<link rel="alternate" hreflang="id" href="../id/">
+<link rel="alternate" hreflang="vi" href="../vi/">
+<link rel="alternate" hreflang="th" href="../th/">
+<link rel="alternate" hreflang="hi" href="../hi/">
+<link rel="alternate" hreflang="x-default" href="../en-US/">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff; --fg: #1b1b1f; --muted: #5b5f6a; --line: #e2e4ea; --accent: #3d5afe;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121317; --fg: #e8e9ee; --muted: #a0a4b0; --line: #2a2c35; --accent: #8c9eff; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+    overflow-wrap: break-word;
+  }
+  main { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1rem 4rem; }
+  h1 { font-size: 1.6rem; margin: 1.5rem 0 .25rem; line-height: 1.25; }
+  h2 { font-size: 1.1rem; margin: 1.75rem 0 .4rem; }
+  p, li { margin: .4rem 0; }
+  ul { padding-left: 1.2rem; }
+  a { color: var(--accent); }
+  .meta { color: var(--muted); font-size: .9rem; }
+  details { border-bottom: 1px solid var(--line); padding-bottom: .75rem; }
+  summary { cursor: pointer; color: var(--muted); font-size: .9rem; }
+  .langs { list-style: none; padding: 0; margin: .75rem 0 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+  .langs li { margin: 0; }
+  .langs a {
+    display: inline-block; padding: .3rem .75rem; border: 1px solid var(--line); border-radius: 999px;
+    text-decoration: none; color: var(--fg); font-size: .9rem;
+  }
+  .langs a:hover, .langs a:focus-visible, .langs a[aria-current] { border-color: var(--accent); color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<details>
+  <summary>Outros idiomas</summary>
+  <ul class="langs">
+    <li><a href="../en-US/" hreflang="en-US" lang="en-US">English (US)</a></li>
+    <li><a href="../en-GB/" hreflang="en-GB" lang="en-GB">English (UK)</a></li>
+    <li><a href="../pt-BR/" hreflang="pt-BR" lang="pt-BR" aria-current="page">Português (Brasil)</a></li>
+    <li><a href="../pt-PT/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+    <li><a href="../es-ES/" hreflang="es-ES" lang="es-ES">Español (España)</a></li>
+    <li><a href="../es-MX/" hreflang="es-MX" lang="es-MX">Español (Latinoamérica)</a></li>
+    <li><a href="../fr-FR/" hreflang="fr-FR" lang="fr-FR">Français</a></li>
+    <li><a href="../de-DE/" hreflang="de-DE" lang="de-DE">Deutsch</a></li>
+    <li><a href="../it/" hreflang="it" lang="it">Italiano</a></li>
+    <li><a href="../nl/" hreflang="nl" lang="nl">Nederlands</a></li>
+    <li><a href="../pl/" hreflang="pl" lang="pl">Polski</a></li>
+    <li><a href="../tr/" hreflang="tr" lang="tr">Türkçe</a></li>
+    <li><a href="../ru/" hreflang="ru" lang="ru">Русский</a></li>
+    <li><a href="../uk/" hreflang="uk" lang="uk">Українська</a></li>
+    <li><a href="../ja/" hreflang="ja" lang="ja">日本語</a></li>
+    <li><a href="../ko/" hreflang="ko" lang="ko">한국어</a></li>
+    <li><a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+    <li><a href="../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li>
+    <li><a href="../id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+    <li><a href="../vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+    <li><a href="../th/" hreflang="th" lang="th">ไทย</a></li>
+    <li><a href="../hi/" hreflang="hi" lang="hi">हिन्दी</a></li>
+  </ul>
+</details>
+
+<article>
+  <h1>Política de Privacidade — Quantic Vault</h1>
+  <p class="meta">Em vigor desde: 2026-12-14<br>
+  Desenvolvedor: leandro-as — contato: <a href="https://github.com/leandro-as/quanticvault-site/issues">https://github.com/leandro-as/quanticvault-site/issues</a></p>
+  <h2>Resumo</h2>
+  <p>O Quantic Vault é um cofre privado para fotos, vídeos e documentos no seu iPhone. Seus arquivos e seu padrão ficam no seu aparelho, criptografados, e <strong>nós nunca os vemos, coletamos, vendemos ou usamos para publicidade</strong>. Não há conta, login, anúncios, estatísticas de uso nem rastreamento, e o app não tem servidor próprio que guarde qualquer coisa. O único acesso à internet é a verificação de atualização descrita em &quot;Dados que coletamos&quot;.</p>
+  <h2>O que o app guarda no seu aparelho</h2>
+  <ul>
+    <li><strong>Seus arquivos.</strong> As fotos, os vídeos e os documentos que você adiciona são criptografados no aparelho antes de serem gravados, cada um com uma chave aleatória própria (AES-256-GCM). Eles ficam no armazenamento privado do app, fora do backup do iCloud e do computador, e nunca saem do aparelho, a não ser que você mesmo os compartilhe ou exporte.</li>
+    <li><strong>Seu padrão.</strong> O padrão nunca é gravado. O app o transforma numa chave com Argon2id, combina essa chave com outra guardada no Secure Enclave do seu iPhone e usa o resultado para abrir o cofre. Ninguém, nem nós, consegue ver, recuperar ou redefinir o seu padrão.</li>
+    <li><strong>Backups.</strong> Quando você exporta um backup, o app cria um arquivo .qvault criptografado e selado com X-Wing (ML-KEM-768 + X25519), um método pós-quântico híbrido, que só o seu código de recuperação abre. O código de recuperação é mostrado uma única vez; o app guarda apenas uma chave pública derivada dele, nunca o código. Você decide onde salvar ou para quem enviar o arquivo; nós nunca o recebemos.</li>
+    <li><strong>Preferências.</strong> Pequenos ajustes (por exemplo, se você já viu a introdução e o tempo de espera depois de tentativas erradas) ficam gravados no aparelho.</li>
+    <li>Desinstalar o app apaga tudo o que ele gravou. Sem um backup e o código de recuperação dele, ninguém consegue recuperar os arquivos apagados.</li>
+  </ul>
+  <h2>Dados que coletamos</h2>
+  <p>Não coletamos dados pessoais. O app não tem SDKs de estatísticas, de relatórios de falha nem de publicidade, e não usa identificadores de publicidade (IDFA).</p>
+  <!-- IF flags.updateGate = true: keep; otherwise delete down to END flags.updateGate -->
+  <p><strong>Verificação de atualização.</strong> Quando você abre o app, ele pergunta ao nosso servidor se a versão instalada ainda é suportada ou se há uma atualização disponível. A consulta leva apenas o identificador do app e a plataforma (iOS): nenhum dado pessoal, nenhum arquivo e nenhum identificador de usuário ou de aparelho. Como em qualquer conexão à internet, a infraestrutura do servidor vê o seu endereço IP para poder responder, mas ele não é gravado. A resposta fica guardada no seu aparelho. Se a verificação falhar, o app funciona normalmente.</p>
+  <!-- END flags.updateGate -->
+  <h2>Permissões</h2>
+  <p>O app só pede acesso quando você usa a função que precisa dele, e você pode mudar a resposta quando quiser nos Ajustes do iPhone.</p>
+  <ul>
+    <!-- IF flags.camera = true: keep; otherwise delete down to END flags.camera -->
+    <li><strong>Câmera:</strong> usada apenas enquanto você tira fotos dentro do app. Cada foto vai direto para o seu cofre criptografado; ela não é salva na sua fototeca nem enviada para nós ou para terceiros.</li>
+    <!-- END flags.camera -->
+    <li><strong>Fotos:</strong> fotos e vídeos são importados pelo seletor do sistema, que entrega ao app só os itens que você escolhe. O app pede acesso à fototeca apenas se você decidir apagar os originais depois de importar, e usa esse acesso só para apagar esses itens.</li>
+    <li><strong>Arquivos:</strong> documentos são importados pelo seletor de arquivos do sistema, que entrega ao app só os arquivos que você escolhe.</li>
+  </ul>
+  <h2>Terceiros</h2>
+  <p>O app não vende nem compartilha dados com terceiros e não contém SDKs de terceiros. Quando você compartilha um item ou um backup, ou abre um link (site ou página da loja), abre-se o app ou o serviço do sistema que você escolher, que tem a própria política.</p>
+  <h2>Crianças</h2>
+  <p>O app não é direcionado a crianças e não coleta conscientemente dados de menores (ele não coleta dados pessoais de ninguém).</p>
+  <h2>Seus direitos</h2>
+  <p>Como não coletamos dados pessoais, não temos nada sobre você para dar acesso, corrigir ou apagar. Seus arquivos estão sempre sob o seu controle: você pode apagar itens no app quando quiser, e desinstalar o app apaga tudo o que ele gravou.</p>
+  <h2>Mudanças nesta política</h2>
+  <p>Se esta política mudar (por exemplo, se uma versão futura passar a usar um serviço que trate dados), publicaremos a nova versão neste mesmo endereço, com nova data de vigência, antes de a mudança valer.</p>
+  <h2>Contato</h2>
+  <p>Dúvidas ou pedidos: abra uma issue em <a href="https://github.com/leandro-as/quanticvault-site/issues">https://github.com/leandro-as/quanticvault-site/issues</a> (por favor, não inclua informações pessoais) — <a href="https://leandro-as.github.io/quanticvault-site/">https://leandro-as.github.io/quanticvault-site/</a></p>
+</article>
+</main>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="Quantic Vault">
+  <!-- Logo do Quantic Vault (site): ícone completo com o fundo #4F46E5 (colors.primary).
+       Mesma arte de design/icon-foreground.svg; cópia em docs/site/logo.svg. -->
+  <rect width="1024" height="1024" rx="228" fill="#4F46E5"/>
+    <defs>
+    <mask id="qv-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <rect width="1024" height="1024" fill="#FFFFFF"/>
+      <g fill="#000000">
+        <circle cx="362" cy="350" r="22"/><circle cx="462" cy="350" r="22"/><circle cx="562" cy="350" r="22"/><circle cx="662" cy="350" r="22"/>
+        <circle cx="362" cy="450" r="22"/><circle cx="462" cy="450" r="22"/><circle cx="562" cy="450" r="22"/><circle cx="662" cy="450" r="22"/>
+        <circle cx="362" cy="550" r="22"/><circle cx="462" cy="550" r="22"/><circle cx="562" cy="550" r="22"/><circle cx="662" cy="550" r="22"/>
+        <circle cx="362" cy="650" r="22"/><circle cx="462" cy="650" r="22"/><circle cx="562" cy="650" r="22"/><circle cx="662" cy="650" r="22"/>
+      </g>
+      <g fill="none" stroke="#000000" stroke-width="44" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="462,350 562,350 662,450 662,550 562,650 462,650 362,550 362,450 462,350"/>
+        <polyline points="562,550 662,650"/>
+      </g>
+      <g fill="#000000"><circle cx="462" cy="350" r="36"/><circle cx="562" cy="350" r="36"/><circle cx="662" cy="450" r="36"/><circle cx="662" cy="550" r="36"/><circle cx="562" cy="650" r="36"/><circle cx="462" cy="650" r="36"/><circle cx="362" cy="550" r="36"/><circle cx="362" cy="450" r="36"/><circle cx="562" cy="550" r="36"/><circle cx="662" cy="650" r="36"/></g>
+    </mask>
+  </defs>
+  <path fill="#FFFFFF" mask="url(#qv-cut)"
+        d="M512 168 L808 262 Q816 265 816 274 V500 C816 690 690 812 512 872 C334 812 208 690 208 500 V274 Q208 265 216 262 Z"/>
+</svg>
